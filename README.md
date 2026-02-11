@@ -1,7 +1,5 @@
 ## Hello, I'm Min Thway
 
-Here are some ideas to get you started:
-
 -  I’m currently working on King International School at Yangon. I’m currently learning python and networking 
    I’m looking for a organization which fit with my career, u can see what I can do at my repo list. Thanks for your time.
    
